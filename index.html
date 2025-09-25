@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Farm</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+    </head>
+
+    <body>
+
+  <h1>Crop Information</h1>
+
+  <div class="controls">
+    <select id="seasonFilter">
+      <option value="All">All Seasons</option>
+      <option value="January">January</option>
+      <option value="February">February</option>
+      <option value="March">March</option>
+      <option value="April">April</option>
+      <option value="May">May</option>
+      <option value="June">June</option>
+      <option value="July">July</option>
+      <option value="October">October</option>
+      <option value="November">November</option>
+      <option value="December">December</option>
+    </select>
+
+    <input type="text" id="searchInput" placeholder="Search crops..." />
+  </div>
+
+  <div class="crop-list" id="cropList"></div>
+
+  <div class="modal" id="modal">
+    <div class="modal-content" id="modalContent">
+      <span class="close-btn" id="closeModal">&times;</span>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+    <script src="./js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{
+  "crops": [
+    {
+      "id": 1,
+      "name": "Maize",
+      "planting_season": "March to May",
+      "harvesting_time": "90 to 120 days",
+      "recommended_fertilizers": "Apply 150 kg N, 75 kg P₂O₅, and 40 kg K₂O per hectare."
+    },
+    {
+      "id": 2,
+      "name": "Wheat",
+      "planting_season": "October to December",
+      "harvesting_time": "120 to 150 days",
+      "recommended_fertilizers": "Apply 120 kg N, 60 kg P₂O₅, and 30 kg K₂O per hectare."
+    },
+    {
+      "id": 3,
+      "name": "Rice",
+      "planting_season": "June to July",
+      "harvesting_time": "100 to 130 days",
+      "recommended_fertilizers": "Apply 100 kg N, 50 kg P₂O₅, and 25 kg K₂O per hectare."
+    },
+    {
+      "id": 4,
+      "name": "Soybeans",
+      "planting_season": "May to June",
+      "harvesting_time": "80 to 100 days",
+      "recommended_fertilizers": "Apply 50 kg N, 30 kg P₂O₅, and 20 kg K₂O per hectare."
+    },
+    {
+      "id": 5,
+      "name": "Potatoes",
+      "planting_season": "March to April",
+      "harvesting_time": "90 to 120 days",
+      "recommended_fertilizers": "Apply 200 kg N, 100 kg P₂O₅, and 150 kg K₂O per hectare."
+    },
+    {
+      "id": 6,
+      "name": "Tomatoes",
+      "planting_season": "February to March",
+      "harvesting_time": "70 to 90 days",
+      "recommended_fertilizers": "Apply 150 kg N, 75 kg P₂O₅, and 100 kg K₂O per hectare."
+    },
+    {
+      "id": 7,
+      "name": "Cabbage",
+      "planting_season": "January to February",
+      "harvesting_time": "60 to 80 days",
+      "recommended_fertilizers": "Apply 100 kg N, 50 kg P₂O₅, and 70 kg K₂O per hectare."
+    },
+    {
+      "id": 8,
+      "name": "Carrots",
+      "planting_season": "March to April",
+      "harvesting_time": "70 to 90 days",
+      "recommended_fertilizers": "Apply 80 kg N, 40 kg P₂O₅, and 60 kg K₂O per hectare."
+    },
+    {
+      "id": 9,
+      "name": "Onions",
+      "planting_season": "February to March",
+      "harvesting_time": "90 to 110 days",
+      "recommended_fertilizers": "Apply 120 kg N, 60 kg P₂O₅, and 80 kg K₂O per hectare."
+    },
+    {
+      "id": 10,
+      "name": "Lettuce",
+      "planting_season": "March to April",
+      "harvesting_time": "50 to 70 days",
+      "recommended_fertilizers": "Apply 70 kg N, 30 kg P₂O₅, and 40 kg K₂O per hectare."
+    }
+
+
+  ]
+}

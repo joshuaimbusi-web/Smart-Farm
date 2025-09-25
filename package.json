@@ -1,0 +1,22 @@
+{
+  "name": "smart-farm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joshuaimbusi-web/Smart-Farm.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/joshuaimbusi-web/Smart-Farm/issues"
+  },
+  "homepage": "https://github.com/joshuaimbusi-web/Smart-Farm#readme",
+  "dependencies": {
+    "json-server": "^1.0.0-beta.3"
+  }
+}
